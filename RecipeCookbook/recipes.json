@@ -1,0 +1,198 @@
+[
+    {
+        "id": "1",
+        "name": "Pancakes",
+        "category": "Breakfast",
+        "difficulty": "Easy",
+        "prepTime": 10,
+        "cookTime": 15,
+        "servings": 4,
+        "ingredients": [
+            "2 cups all-purpose flour",
+            "2 tablespoons sugar",
+            "2 teaspoons baking powder",
+            "1/2 teaspoon salt",
+            "2 eggs",
+            "1 3/4 cups milk",
+            "1/4 cup melted butter"
+        ],
+        "instructions": "Mix dry ingredients. In another bowl, beat eggs and add milk and butter. Combine wet and dry ingredients. Cook on griddle until golden brown on both sides.",
+        "cuisine": "American"
+    },
+    {
+        "id": "2",
+        "name": "Caesar Salad",
+        "category": "Lunch",
+        "difficulty": "Easy",
+        "prepTime": 15,
+        "cookTime": 0,
+        "servings": 2,
+        "ingredients": [
+            "1 head romaine lettuce",
+            "1/2 cup Caesar dressing",
+            "1/2 cup parmesan cheese",
+            "1 cup croutons",
+            "2 anchovy fillets (optional)"
+        ],
+        "instructions": "Chop lettuce into bite-sized pieces. Toss with dressing, cheese, and croutons. Add anchovies if desired. Serve immediately.",
+        "cuisine": "Italian"
+    },
+    {
+        "id": "3",
+        "name": "Spaghetti Carbonara",
+        "category": "Dinner",
+        "difficulty": "Medium",
+        "prepTime": 10,
+        "cookTime": 20,
+        "servings": 4,
+        "ingredients": [
+            "1 pound spaghetti",
+            "8 oz pancetta or bacon",
+            "4 eggs",
+            "1 cup parmesan cheese",
+            "Black pepper to taste",
+            "Salt to taste"
+        ],
+        "instructions": "Cook pasta according to package. Fry pancetta until crispy. Beat eggs and mix with cheese. Combine hot pasta with pancetta, then quickly stir in egg mixture. Season with pepper.",
+        "cuisine": "Italian"
+    },
+    {
+        "id": "4",
+        "name": "Chocolate Chip Cookies",
+        "category": "Dessert",
+        "difficulty": "Easy",
+        "prepTime": 15,
+        "cookTime": 12,
+        "servings": 24,
+        "ingredients": [
+            "2 1/4 cups flour",
+            "1 cup butter, softened",
+            "3/4 cup sugar",
+            "3/4 cup brown sugar",
+            "2 eggs",
+            "2 teaspoons vanilla",
+            "2 cups chocolate chips"
+        ],
+        "instructions": "Cream butter and sugars. Beat in eggs and vanilla. Mix in flour gradually. Stir in chocolate chips. Drop by spoonfuls onto baking sheet. Bake at 375°F for 9-11 minutes.",
+        "cuisine": "American"
+    },
+    {
+        "id": "5",
+        "name": "Chicken Stir Fry",
+        "category": "Dinner",
+        "difficulty": "Medium",
+        "prepTime": 20,
+        "cookTime": 15,
+        "servings": 4,
+        "ingredients": [
+            "1 lb chicken breast, sliced",
+            "2 cups mixed vegetables",
+            "3 cloves garlic, minced",
+            "2 tablespoons soy sauce",
+            "1 tablespoon sesame oil",
+            "1 teaspoon ginger, grated",
+            "Cooked rice for serving"
+        ],
+        "instructions": "Heat oil in wok. Cook chicken until done, set aside. Stir fry vegetables with garlic and ginger. Add chicken back in. Add soy sauce and toss. Serve over rice.",
+        "cuisine": "Asian"
+    },
+    {
+        "id": "6",
+        "name": "French Toast",
+        "category": "Breakfast",
+        "difficulty": "Easy",
+        "prepTime": 5,
+        "cookTime": 10,
+        "servings": 4,
+        "ingredients": [
+            "8 slices bread",
+            "4 eggs",
+            "1/2 cup milk",
+            "1 teaspoon vanilla",
+            "1 teaspoon cinnamon",
+            "Butter for cooking",
+            "Maple syrup for serving"
+        ],
+        "instructions": "Beat eggs with milk, vanilla, and cinnamon. Dip bread in mixture. Cook in buttered pan until golden on both sides. Serve with syrup.",
+        "cuisine": "French"
+    },
+    {
+        "id": "7",
+        "name": "Greek Salad",
+        "category": "Lunch",
+        "difficulty": "Easy",
+        "prepTime": 15,
+        "cookTime": 0,
+        "servings": 4,
+        "ingredients": [
+            "2 cucumbers, diced",
+            "3 tomatoes, diced",
+            "1 red onion, sliced",
+            "1 cup feta cheese",
+            "1/2 cup olives",
+            "Olive oil and lemon juice"
+        ],
+        "instructions": "Combine all vegetables in a bowl. Top with feta and olives. Drizzle with olive oil and lemon juice. Season with salt and oregano.",
+        "cuisine": "Greek"
+    },
+    {
+        "id": "8",
+        "name": "Beef Tacos",
+        "category": "Dinner",
+        "difficulty": "Easy",
+        "prepTime": 10,
+        "cookTime": 15,
+        "servings": 6,
+        "ingredients": [
+            "1 lb ground beef",
+            "Taco seasoning",
+            "12 taco shells",
+            "Shredded lettuce",
+            "Diced tomatoes",
+            "Shredded cheese",
+            "Sour cream"
+        ],
+        "instructions": "Brown ground beef. Add taco seasoning and water, simmer. Fill taco shells with meat. Top with lettuce, tomatoes, cheese, and sour cream.",
+        "cuisine": "Mexican"
+    },
+    {
+        "id": "9",
+        "name": "Brownies",
+        "category": "Dessert",
+        "difficulty": "Easy",
+        "prepTime": 15,
+        "cookTime": 30,
+        "servings": 16,
+        "ingredients": [
+            "1 cup butter",
+            "2 cups sugar",
+            "4 eggs",
+            "3/4 cup cocoa powder",
+            "1 cup flour",
+            "1/2 teaspoon salt",
+            "1 teaspoon vanilla"
+        ],
+        "instructions": "Melt butter. Mix in sugar, eggs, and vanilla. Add cocoa, flour, and salt. Pour into greased pan. Bake at 350°F for 25-30 minutes. Don't overbake!",
+        "cuisine": "American"
+    },
+    {
+        "id": "10",
+        "name": "Pad Thai",
+        "category": "Dinner",
+        "difficulty": "Hard",
+        "prepTime": 30,
+        "cookTime": 15,
+        "servings": 4,
+        "ingredients": [
+            "8 oz rice noodles",
+            "2 tablespoons fish sauce",
+            "2 tablespoons tamarind paste",
+            "1 tablespoon sugar",
+            "2 eggs",
+            "1 cup bean sprouts",
+            "Peanuts and lime for garnish"
+        ],
+        "instructions": "Soak noodles. Mix sauce ingredients. Stir fry protein, push aside. Scramble eggs. Add noodles and sauce. Toss with bean sprouts. Garnish with peanuts and lime.",
+        "cuisine": "Thai"
+    }
+]
